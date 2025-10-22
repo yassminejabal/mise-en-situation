@@ -1,0 +1,62 @@
+body{
+
+}
+.titre{
+    display: inline;
+    position: absolute;
+}
+.nav-1{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+
+}
+.img{
+    
+    left: 10px;
+    width: 600px;
+    height: 600px;
+    position: sticky;
+    position: relative;
+
+}
+.box{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.box-2{
+    padding: 80px;
+}
+.bot{
+    padding: 2px;
+    border: red 5px;
+    border-radius: 100%;
+}
+.bot{
+
+    border: solid 3px red ;
+    border-radius: 100%;
+}
+.bootom{
+    border: px red solid;
+    
+}
+.element{
+     
+}
+.gg{
+    display: block; 
+}
+
+.element{
+    position: absolute;
+    top: 300px;
+}
+.li{
+    display: block;
+}
+.liink{
+    display: inline;
+}
